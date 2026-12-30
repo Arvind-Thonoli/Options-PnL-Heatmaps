@@ -43,7 +43,7 @@ The displayed P&L is calculated as the modelled option value less the user-enter
 ## Application Screenshots
 
 ### Options Pricing Heatmaps
-![Options pricing heatmaps](images/options-heatmap.png)
+![Options pricing heatmaps](images/Options-heatmap.png)
 
 ### Profit and Loss Heatmaps
-![Options PnL heatmaps](images/pnl-heatmap.png)
+![Options PnL heatmaps](images/PnL-Heatmap.png)
