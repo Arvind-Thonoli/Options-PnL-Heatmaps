@@ -40,3 +40,10 @@ The displayed P&L is calculated as the modelled option value less the user-enter
 
 - `Pricing.py`: Streamlit application and heatmap calculations.
 - `requirements.txt`: Python dependencies.
+## Application Screenshots
+
+### Options Pricing Heatmaps
+![Options pricing heatmaps](images/options-heatmap.png)
+
+### Profit and Loss Heatmaps
+![Options PnL heatmaps](images/pnl-heatmap.png)
