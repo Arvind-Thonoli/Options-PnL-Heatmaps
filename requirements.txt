@@ -3,4 +3,3 @@ streamlit
 numpy
 jax
 colorspacious 
-scipy.stats
